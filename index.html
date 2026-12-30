@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROYAL CASINO</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+
+<header>
+    <h1>👑 ROYAL CASINO</h1>
+    <p>WELCOME TO THE GAME</p>
+</header>
+
+<div class="balance">
+    <span>💎 Баланси шумо</span>
+    <h2 id="balance">1000</h2>
+    <small>Тангаҳои виртуалӣ</small>
+</div>
+
+<div class="menu">
+    <button onclick="showGame('slots')">🎰 SLOT</button>
+    <button onclick="showGame('wheel')">🎡 WHEEL</button>
+</div>
+
+<section id="slots" class="game">
+    <h2>🎰 SLOT MACHINE</h2>
+
+    <div class="slot">
+        <span id="s1">🍒</span>
+        <span id="s2">🍋</span>
+        <span id="s3">💎</span>
+    </div>
+
+    <p>Арзиши бозӣ: 50 танга</p>
+    <button class="play" onclick="spin()">SPIN</button>
+    <h3 id="result">БАРОРИ КОР!</h3>
+</section>
+
+<section id="wheel" class="game hidden">
+    <h2>🎡 LUCKY WHEEL</h2>
+    <div id="wheelCircle">🎁</div>
+    <p>Арзиши бозӣ: 50 танга</p>
+    <button class="play" onclick="spinWheel()">SPIN WHEEL</button>
+    <h3 id="wheelResult">Барори кор!</h3>
+</section>
+
+<footer>
+    <p>ROYAL CASINO © 2026</p>
+    <p>Virtual coins only</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
